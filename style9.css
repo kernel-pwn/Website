@@ -1,0 +1,18 @@
+* {
+    box-sizing: border-box;
+}
+.container{
+    background-color: darkmagenta;
+    height: 100vh;
+}
+.box{
+    background-color: aliceblue;
+    border: 2px solid;
+    padding: 20px;
+    height: auto;
+    width: 50%;
+    float: left;
+    text-align: center;
+
+    max-width: 75%;
+}
